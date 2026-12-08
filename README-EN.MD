@@ -1,11 +1,18 @@
 # LCCHub-Frontend
 
 [![es](https://img.shields.io/badge/lang-es-yellow.svg)](https://github.com/enriquegiottonini/lcchub-dev/blob/main/README.md)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
 As part of a Social Service project at the Computer Science Unit (LCC) of the University of Sonora,
 it was proposed to develop an innovative web portal.
 The main objective was to provide LCC students with information related to the program and
 with a personalized tracking of their academic trajectory.
+
+**Live:** <https://lcc-hub.unison.mx/home> · **CMS and API:** [lcchub-backend-dev](https://github.com/enriquegiottonini/lcchub-backend-dev)
+
+![LCC Hub home page](/repo/lcchub-home.jpeg)
+
+**Stack:** Next.js 14 · TypeScript · Tailwind CSS · Radix UI · Firebase Firestore · Azure AD (MSAL) · Strapi
 
 ## Features
 
@@ -18,16 +25,10 @@ with a personalized tracking of their academic trajectory.
 
 ## Requirements
 
-`node v22.1.0`
-`npm 10.7.0`
-
-## Requisitos
-
 - `node v22.1.0`
 - `npm 10.7.0`
 - Firebase credentials and a firestore database with tables for Students, Subjects, and Curricular Maps as described in [`src/types.ts`](https://github.com/enriquegiottonini/lcchub-dev/blob/main/src/lib/types.ts)
-- Servidor web con
-- A web server in `http://localhost:1337` with GET endpoints for Events, SoyLCCVideos, and Proyects Offerings as described in [`src/types.ts`](https://github.com/enriquegiottonini/lcchub-dev/blob/main/src/lib/types.ts)
+- A web server in `http://localhost:1337` with GET endpoints for Events, SoyLCCVideos, and Project Offerings as described in [`src/types.ts`](https://github.com/enriquegiottonini/lcchub-dev/blob/main/src/lib/types.ts)
 - AZURE AD credentials from an SPA for access to users in your organization
 - An `.env` file with the following information:
 
@@ -70,3 +71,7 @@ NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID=xxxx-xx-x
 ### `/dashboard/lccmap`
 
 ![lcc map page](/repo/lcchub-dashboard-lccmap.jpeg)
+
+## License
+
+The code in this repository is licensed under [GPL-3.0](LICENSE).

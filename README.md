@@ -1,9 +1,16 @@
 # LCCHub-Frontend
 
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/enriquegiottonini/lcchub-dev/blob/main/README-EN.MD)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
 Como parte de un proyecto de Servicio Social en la unidad de Ciencias de la Computación (LCC) de la Universidad de Sonora, se propuso desarrollar un portal web innovador. El objetivo principal era proporcionar a los estudiantes de LCC información relevante del programa y
 un seguimiento personalizado de su trayectoria académica.
+
+**En producción:** <https://lcc-hub.unison.mx/home> · **CMS y API:** [lcchub-backend-dev](https://github.com/enriquegiottonini/lcchub-backend-dev)
+
+![Página de inicio de LCC Hub](/repo/lcchub-home.jpeg)
+
+**Stack:** Next.js 14 · TypeScript · Tailwind CSS · Radix UI · Firebase Firestore · Azure AD (MSAL) · Strapi
 
 ## Funcionalidades
 
@@ -62,3 +69,7 @@ NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID=xxxx-xx-x
 ### `/dashboard/lccmap`
 
 ![lcc map page](/repo/lcchub-dashboard-lccmap.jpeg)
+
+## Licencia
+
+El código de este repositorio usa la licencia [GPL-3.0](LICENSE).
